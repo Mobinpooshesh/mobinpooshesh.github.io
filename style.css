@@ -755,3 +755,9 @@ body { background: var(--paper); color: var(--ink); }
   .theme-toggle { order: 2; }
   .nav-links { order: 3; }
 }
+
+.skip-link { background: var(--surface); color: var(--ink); }
+:root[data-theme="dark"] .consultation-context { background: var(--surface-soft); color: var(--ink); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .consultation-context { background: var(--surface-soft); color: var(--ink); }
+}
