@@ -761,3 +761,128 @@ body { background: var(--paper); color: var(--ink); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .consultation-context { background: var(--surface-soft); color: var(--ink); }
 }
+
+
+/* Desktop refinement: balanced type scale, centered content and calmer spacing. */
+:root {
+  --surface: #ffffff;
+  --surface-soft: #eef3f8;
+  --page-glow: #eaf1f8;
+  font-size: 16px;
+}
+body {
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 400;
+  background:
+    radial-gradient(ellipse at 50% 0%, var(--page-glow), transparent 58%),
+    var(--paper);
+}
+.navigation {
+  min-height: 72px;
+  padding: 12px max(32px, calc((100% - 1240px) / 2));
+  gap: 28px;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.nav-brand { font-size: 21px; letter-spacing: -.2px; }
+.nav-links { gap: clamp(18px, 2.3vw, 34px); font-size: 15px; }
+.nav-links > a, .insurance-menu summary { transition: color .18s ease; }
+.nav-links > a:hover, .insurance-menu summary:hover { color: var(--blue); }
+.theme-toggle { font-size: 13px; }
+.home-hero {
+  max-width: 1240px;
+  min-height: 350px;
+  padding: 54px 36px 48px;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: clamp(48px, 8vw, 120px);
+}
+.home-hero h1 { font-size: clamp(32px, 3.2vw, 46px); line-height: 1.45; }
+.home-hero p:not(.eyebrow) { font-size: 17px; line-height: 1.95; }
+.home-hero img { width: 176px; }
+.eyebrow { font-size: 13px; letter-spacing: .1px; }
+.primary, .price { padding: 11px 20px; font-size: 14px; }
+.catalogue { max-width: 1240px; padding: 34px 36px; }
+.catalogue-title h2 { font-size: 27px; }
+.catalogue-title > span { font-size: 13px; }
+.catalogue-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.category {
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 22px #10243b08;
+}
+.category-heading { min-height: 68px; gap: 13px; }
+.category-heading img { width: 52px; height: 58px; }
+.category h3 { font-size: 17px; line-height: 1.65; }
+.category-heading p { font-size: 13px; }
+.category-number { width: 52px; height: 54px; font-size: 24px; }
+.product-list { font-size: 14px; }
+.product-list summary, .category-link { font-size: 13px; }
+.product-list li { margin: 7px 0; }
+.hero { max-width: 1080px; padding: 48px 32px 16px; }
+.hero h1 { font-size: 32px; }
+.hero p { font-size: 16px; }
+.breadcrumb { font-size: 13px; }
+.cards {
+  max-width: 1240px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 0 32px 32px;
+}
+.k1 { padding: 24px; border-radius: 15px; box-shadow: 0 5px 22px #10243b08; }
+.k1 h2 { font-size: 20px; }
+.k1 p { font-size: 16px; line-height: 1.9; }
+.coverage-note { max-width: 1176px; font-size: 14px; }
+.office-address { font-size: 15px; }
+.site-footer { padding: 36px 24px 20px; }
+.site-footer-brand { font-size: 21px; }
+.site-footer-caption, .site-footer-copy { font-size: 13px; }
+.site-footer-contact { font-size: 14px; }
+:root[data-theme="dark"] {
+  --page-glow: #17283a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --page-glow: #17283a; }
+}
+:root[data-theme="dark"] .navigation,
+:root[data-theme="dark"] .category,
+:root[data-theme="dark"] .k1,
+:root[data-theme="dark"] .menu-panel,
+:root[data-theme="dark"] #empty-results,
+:root[data-theme="dark"] .search-box input {
+  box-shadow: 0 8px 28px #00000020;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .navigation,
+  :root:not([data-theme="light"]) .category,
+  :root:not([data-theme="light"]) .k1,
+  :root:not([data-theme="light"]) .menu-panel,
+  :root:not([data-theme="light"]) #empty-results,
+  :root:not([data-theme="light"]) .search-box input {
+    box-shadow: 0 8px 28px #00000020;
+  }
+}
+@media (max-width: 1100px) {
+  .navigation { padding-inline: 24px; }
+  .home-hero { padding-inline: 28px; }
+  .catalogue { padding-inline: 28px; }
+  .catalogue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards { padding-inline: 24px; }
+}
+@media (max-width: 700px) {
+  body { background: var(--paper); }
+  .navigation { padding: 12px 16px; }
+  .home-hero { min-height: 0; }
+  .catalogue { padding: 22px 16px; }
+  .cards { padding-inline: 16px; }
+}
+@media (min-width: 701px) and (max-width: 900px) {
+  .nav-links { gap: 14px; font-size: 14px; }
+  .nav-brand { font-size: 18px; }
+  .theme-toggle { padding-inline: 10px; }
+}
+@media (min-width: 1500px) {
+  .home-hero, .catalogue { max-width: 1320px; }
+  .catalogue-grid { gap: 24px; }
+}
