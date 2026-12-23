@@ -926,3 +926,13 @@ body {
 button, input, select, textarea {
   font-family: "B Nazanin", "BNazanin", "B Nazanin+", serif !important;
 }
+
+/* Slightly stronger B Nazanin typography without making body text too heavy. */
+:root, body, body * {
+  font-family: "B Nazanin", "BNazanin", "B Nazanin+", serif !important;
+  font-weight: 600 !important;
+}
+h1, h2, h3, h4, strong, b, .nav-brand, .category-link, .primary,
+.price, .site-footer-brand {
+  font-weight: 700 !important;
+}
