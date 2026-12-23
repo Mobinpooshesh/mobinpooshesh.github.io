@@ -920,3 +920,9 @@ body {
   .nav-brand { gap: 6px; font-size: 14px; }
   .nav-brand img { width: 34px; height: 34px; flex-basis: 34px; }
 }
+
+/* Use B Nazanin wherever it is installed; retain a serif fallback on other devices. */
+:root, body, body *,
+button, input, select, textarea {
+  font-family: "B Nazanin", "BNazanin", "B Nazanin+", serif !important;
+}
