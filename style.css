@@ -28,6 +28,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: Tahoma, "Segoe UI", sans-serif;
+  font-weight: 700;
 }
 a {
   color: var(--blue);
