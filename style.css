@@ -749,3 +749,9 @@ body { background: var(--paper); color: var(--ink); }
 @media (prefers-reduced-motion: no-preference) {
   .category, .k1, .primary, .price, .theme-toggle { transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
 }
+
+@media (max-width: 700px) {
+  .nav-brand { order: 1; }
+  .theme-toggle { order: 2; }
+  .nav-links { order: 3; }
+}
