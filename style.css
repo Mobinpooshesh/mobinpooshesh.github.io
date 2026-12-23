@@ -936,3 +936,17 @@ h1, h2, h3, h4, strong, b, .nav-brand, .category-link, .primary,
 .price, .site-footer-brand {
   font-weight: 700 !important;
 }
+
+
+/* Copyright mark in the footer. */
+.site-footer-copy::before {
+  content: "©";
+  display: inline-block;
+  margin-inline-end: 7px;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.05em;
+  line-height: 1;
+  vertical-align: baseline;
+  opacity: .85;
+}
