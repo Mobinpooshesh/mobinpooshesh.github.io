@@ -9,7 +9,7 @@
   font-family: Tahoma, "Segoe UI", sans-serif;
   color: var(--ink);
   background: var(--paper);
-  font-size: 14px;
+  font-size: 16px;
 }
 *,
 *::before,
@@ -85,7 +85,7 @@ input:focus-visible {
 }
 .nav-brand {
   color: var(--deep);
-  font-size: 19px;
+  font-size: 21px;
   font-weight: bold;
   white-space: nowrap;
 }
@@ -93,7 +93,7 @@ input:focus-visible {
   display: flex;
   align-items: center;
   gap: 28px;
-  font-size: 14px;
+  font-size: 16px;
 }
 .nav-links > a {
   padding: 6px 0;
@@ -155,7 +155,7 @@ input:focus-visible {
   justify-self: center;
 }
 .eyebrow {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: bold;
   color: var(--blue);
   margin: 0 0 4px;
@@ -186,12 +186,12 @@ input:focus-visible {
   margin-bottom: 24px;
 }
 .catalogue-title h2 {
-  font-size: 28px;
+  font-size: 30px;
   margin: 0;
   color: var(--deep);
 }
 .catalogue-title > span {
-  font-size: 13px;
+  font-size: 15px;
   color: var(--muted);
 }
 .search-box {
@@ -201,7 +201,7 @@ input:focus-visible {
 .search-box label {
   display: block;
   margin-bottom: 8px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: bold;
 }
 .search-box input {
@@ -211,11 +211,11 @@ input:focus-visible {
   background: #fff;
   border-radius: 8px;
   color: var(--ink);
-  font-size: 16px;
+  font-size: 18px;
   min-height: 48px;
 }
 .search-box p {
-  font-size: 13px;
+  font-size: 15px;
   color: var(--muted);
   margin: 6px 0;
   min-height: 25px;
@@ -256,7 +256,7 @@ input:focus-visible {
 }
 .category h3 {
   margin: 0;
-  font-size: 17px;
+  font-size: 19px;
   line-height: 1.85;
 }
 .category h3 a {
@@ -264,7 +264,7 @@ input:focus-visible {
   color: var(--deep);
 }
 .category-heading p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--muted);
   margin: 4px 0;
 }
@@ -277,13 +277,13 @@ input:focus-visible {
   color: var(--blue);
   border: 1px solid var(--line);
   border-radius: 6px;
-  font-size: 24px;
+  font-size: 26px;
 }
 .product-list {
   margin-top: 14px;
   border-top: 1px solid var(--line);
   padding-top: 12px;
-  font-size: 13px;
+  font-size: 15px;
 }
 .product-list summary {
   cursor: pointer;
@@ -306,7 +306,7 @@ input:focus-visible {
 .category-link {
   display: inline-block;
   margin-top: 14px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: bold;
   text-decoration: none;
 }
@@ -336,7 +336,7 @@ input:focus-visible {
   max-width: 850px;
 }
 .breadcrumb {
-  font-size: 13px;
+  font-size: 15px;
   text-decoration: none;
 }
 .cards {
@@ -365,13 +365,13 @@ input:focus-visible {
 }
 .k1 h2 {
   margin: 0 0 12px;
-  font-size: 20px;
+  font-size: 22px;
   color: var(--deep);
   line-height: 1.8;
 }
 .k1 p {
   margin: 0 0 22px;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 2;
   flex: 1;
 }
@@ -381,7 +381,7 @@ input:focus-visible {
   background: var(--deep);
   color: white;
   text-decoration: none;
-  font-size: 14px;
+  font-size: 16px;
   padding: 10px 16px;
   border-radius: 6px;
 }
@@ -393,7 +393,7 @@ input:focus-visible {
   padding: 16px 0;
   margin: 20px auto;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 2;
 }
 .cards + .coverage-note {
@@ -408,7 +408,7 @@ input:focus-visible {
 }
 .office-address {
   font-style: normal;
-  font-size: 14px;
+  font-size: 16px;
   margin-bottom: 20px;
   line-height: 2;
 }
@@ -428,12 +428,12 @@ input:focus-visible {
   margin: 0 auto;
 }
 .site-footer-brand {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: bold;
   margin-bottom: 7px;
 }
 .site-footer-caption {
-  font-size: 14px;
+  font-size: 16px;
   color: #dceaff;
   margin: 0 0 17px;
 }
@@ -465,7 +465,7 @@ input:focus-visible {
   text-decoration: none;
   padding: 9px 15px;
   border-radius: 6px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: bold;
 }
 .site-footer-copy {
@@ -473,7 +473,7 @@ input:focus-visible {
   margin-top: 22px;
   padding-top: 13px;
   color: #dceaff;
-  font-size: 12px;
+  font-size: 14px;
 }
 @media (min-width: 1500px) {
   .home-hero {
@@ -506,7 +506,7 @@ input:focus-visible {
     gap: 8px;
   }
   .nav-links {
-    font-size: 13px;
+    font-size: 15px;
     gap: 20px;
     flex-wrap: wrap;
   }
@@ -525,19 +525,19 @@ input:focus-visible {
     gap: 16px;
   }
   .home-hero h1 {
-    font-size: 26px;
+    font-size: 28px;
   }
   .home-hero img {
     width: 100px;
   }
   .home-hero p:not(.eyebrow) {
-    font-size: 14px;
+    font-size: 16px;
   }
   .catalogue {
     padding: 24px 18px;
   }
   .catalogue-title h2 {
-    font-size: 24px;
+    font-size: 26px;
   }
   .cards {
     grid-template-columns: 1fr;
@@ -558,7 +558,7 @@ input:focus-visible {
     max-width: 400px;
   }
   .site-footer-brand {
-    font-size: 16px;
+    font-size: 18px;
   }
 }
 @media (max-width: 480px) {
@@ -584,7 +584,7 @@ input:focus-visible {
     min-height: 72px;
   }
   .site-footer-phones a {
-    font-size: 13px;
+    font-size: 15px;
     padding-inline: 6px;
   }
 }
