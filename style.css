@@ -886,3 +886,11 @@ body {
   .home-hero, .catalogue { max-width: 1320px; }
   .catalogue-grid { gap: 24px; }
 }
+
+
+/* Keep desktop typography confident without making every line look heavy. */
+@media (min-width: 701px) {
+  body, body * { font-weight: 500 !important; }
+  h1, h2, h3, strong, b, .nav-brand, .category-link, .primary,
+  .price, .site-footer-brand, .theme-toggle { font-weight: 700 !important; }
+}
