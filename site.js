@@ -1,40 +1,53 @@
 (() => {
   "use strict";
 
-  // Theme defaults to the device setting; a user's choice is remembered.
+  // Follow the operating system until the visitor chooses a theme.
   const root = document.documentElement;
+  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
   let savedTheme = null;
   try { savedTheme = localStorage.getItem("site-theme"); } catch (_) {}
   if (savedTheme === "light" || savedTheme === "dark") root.dataset.theme = savedTheme;
+
+  const themeMeta = document.querySelector('meta[name="theme-color"]') ||
+    (() => {
+      const meta = document.createElement("meta");
+      meta.name = "theme-color";
+      document.head.append(meta);
+      return meta;
+    })();
+
+  const isDark = () => root.dataset.theme
+    ? root.dataset.theme === "dark"
+    : systemTheme.matches;
+
+  const syncThemeAppearance = () => {
+    const dark = isDark();
+    themeMeta.content = dark ? "#101923" : "#f5f7fb";
+    const button = document.querySelector(".theme-toggle");
+    if (button) {
+      button.textContent = dark ? "☀️ حالت روشن" : "🌙 حالت تیره";
+      button.setAttribute("aria-pressed", String(dark));
+      button.setAttribute("aria-label", dark ? "تغییر به حالت روشن" : "تغییر به حالت تیره");
+    }
+  };
+
   const nav = document.querySelector(".navigation");
   if (nav && !nav.querySelector(".theme-toggle")) {
     const themeButton = document.createElement("button");
     themeButton.type = "button";
     themeButton.className = "theme-toggle";
-    themeButton.setAttribute("aria-label", "تغییر حالت نمایش");
-    const renderThemeButton = () => {
-      const dark = root.dataset.theme
-        ? root.dataset.theme === "dark"
-        : window.matchMedia("(prefers-color-scheme: dark)").matches;
-      themeButton.textContent = dark ? "☀️ حالت روشن" : "🌙 حالت تیره";
-      themeButton.setAttribute("aria-pressed", String(dark));
-    };
     themeButton.addEventListener("click", () => {
-      const currentDark = root.dataset.theme
-        ? root.dataset.theme === "dark"
-        : window.matchMedia("(prefers-color-scheme: dark)").matches;
-      const next = currentDark ? "light" : "dark";
+      const next = isDark() ? "light" : "dark";
       root.dataset.theme = next;
       try { localStorage.setItem("site-theme", next); } catch (_) {}
-      renderThemeButton();
+      syncThemeAppearance();
     });
     nav.append(themeButton);
-    renderThemeButton();
-    const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
-    systemTheme.addEventListener?.("change", () => {
-      if (!root.dataset.theme) renderThemeButton();
-    });
   }
+  syncThemeAppearance();
+  systemTheme.addEventListener?.("change", () => {
+    if (!root.dataset.theme) syncThemeAppearance();
+  });
 
   const menu = document.querySelector(".insurance-menu");
   document.addEventListener("click", (event) => {
